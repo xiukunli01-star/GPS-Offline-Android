@@ -14,6 +14,7 @@ import android.provider.Settings
 import android.graphics.*
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
+import android.view.MotionEvent
 import android.view.View
 import android.widget.*
 import androidx.core.app.ActivityCompat
