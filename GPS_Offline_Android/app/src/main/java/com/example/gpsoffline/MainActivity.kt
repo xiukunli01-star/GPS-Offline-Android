@@ -329,8 +329,8 @@ class OfflineMapView(ctx: android.content.Context) : View(ctx) {
         val centerY = height / 2f
         val tileX = floor(worldX).toInt()
         val tileY = floor(worldY).toInt()
-        val fracX = (worldX - tileX) * tileSize
-        val fracY = (worldY - tileY) * tileSize
+        val fracX = ((worldX - tileX) * tileSize.toDouble()).toFloat()
+        val fracY = ((worldY - tileY) * tileSize.toDouble()).toFloat()
         val radius = ceil(max(width, height) / tileSize / 2).toInt() + 1
         for (dx in -radius..radius) for (dy in -radius..radius) {
             val x = tileX + dx
